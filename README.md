@@ -22,12 +22,19 @@ NeuroBot X is a software-based virtual robot that learns, using Reinforcement Le
 - Q-learning (Reinforcement Learning)
 
 ## Group Members
-| Name | Roll Number | Role |
+| Name | Roll Number | 
 |[Ebadat khan]|[F23BARIN1E02060]| [Group Leader]|
+
 | [Mahnoor Fatima] | [ F23BARIN1E02072] 
+
 | [Aiman Ghazanfar] | [F23BARIN1E02084 ] |
+
 | [Hafsa Arshad ] | [F23BARIN1E02054 ] | 
+
 | [Anam AKbar ] | [F23BARIN1E02078 ] | 
+
 | [Dua Fatima] | [F23BARIN1E02066 ] | 
+
 **Course:** [Robotics ]
+
 **Instructor:** [Sir Muzammil Ur Rehman]
